@@ -1,11 +1,7 @@
-
-
 <div align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Covered+By+Your+Grace&pause=1000&color=F7F7F7&width=435&lines=Belive+in+youself.+you+are+stonger++" alt="Typing SVG" /></a>
 </div>
 
-
-![Profile Views](https://komarev.com/ghpvc/?username=Prata-del&style=flat-square&color=000000&label=PROFILE+VIEWS)
 
 
 ---
@@ -74,7 +70,7 @@
 <div align="center">
 <img width="300" height="200" alt="Image" src="https://github.com/user-attachments/assets/c5dddf19-1754-4f17-964c-fd367b4b1701" />
 
-<img src="https://streak-stats.demolab.com?user=Prata-del&theme=dark&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&background=0d0d0d&border=2a2a2a&stroke=2a2a2a&dates=AAAAAA&sideLabels=FFFFFF" alt="streak"/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=pasakornkhwork-dotcom&theme=dark)](https://git.io/streak-stats)
 
 <br/>
 
@@ -86,6 +82,6 @@
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Prata-del&bg_color=0d0d0d&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=false&border_color=2a2a2a&title_color=FFFFFF)](https://github.com/Prata-del)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pasakornkhwork-dotcom&bg_color=0d0d0d&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=false&border_color=2a2a2a&title_color=FFFFFF)](https://github.com/pasakornkhwork-dotcom)
 
 </div>
